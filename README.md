@@ -64,24 +64,24 @@
  > 
 > 🔑 13 Private Repositories 
  > 
-**I'm a Night 🦉** 
+**I'm an Early 🐤** 
 
 ```text
-🌞 Morning                424 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.52 % 
-🌆 Daytime                1268 commits        ████████░░░░░░░░░░░░░░░░░   31.46 % 
-🌃 Evening                1886 commits        ████████████░░░░░░░░░░░░░   46.80 % 
-🌙 Night                  452 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.22 % 
+🌞 Morning                23 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.27 % 
+🌆 Daytime                129 commits         █████████████░░░░░░░░░░░░   52.02 % 
+🌃 Evening                81 commits          ████████░░░░░░░░░░░░░░░░░   32.66 % 
+🌙 Night                  15 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.05 % 
 ```
-📅 **I'm Most Productive on Saturday** 
+📅 **I'm Most Productive on Friday** 
 
 ```text
-Monday                   666 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.53 % 
-Tuesday                  632 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.68 % 
-Wednesday                471 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.69 % 
-Thursday                 782 commits         █████░░░░░░░░░░░░░░░░░░░░   19.40 % 
-Friday                   337 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 % 
-Saturday                 806 commits         █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
-Sunday                   336 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.34 % 
+Monday                   38 commits          ████░░░░░░░░░░░░░░░░░░░░░   15.32 % 
+Tuesday                  22 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
+Wednesday                30 commits          ███░░░░░░░░░░░░░░░░░░░░░░   12.10 % 
+Thursday                 18 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.26 % 
+Friday                   62 commits          ██████░░░░░░░░░░░░░░░░░░░   25.00 % 
+Saturday                 53 commits          █████░░░░░░░░░░░░░░░░░░░░   21.37 % 
+Sunday                   25 commits          ███░░░░░░░░░░░░░░░░░░░░░░   10.08 % 
 ```
 
 
@@ -106,14 +106,12 @@ No Activity Tracked This Week
 No AI Coding Activity Tracked This Week
 ```
 
-**I Mostly Code in Python** 
+**I Mostly Code in TypeScript** 
 
 ```text
-Python                   9 repos             █████████░░░░░░░░░░░░░░░░   36.00 % 
-TypeScript               7 repos             ███████░░░░░░░░░░░░░░░░░░   28.00 % 
-PHP                      4 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.00 % 
-Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
-C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   04.00 % 
+TypeScript               3 repos             ███████████████░░░░░░░░░░   60.00 % 
+Jupyter Notebook         1 repo              █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
+Python                   1 repo              █████░░░░░░░░░░░░░░░░░░░░   20.00 % 
 ```
 
 
@@ -123,5 +121,5 @@ C++                      1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/JohnChung2002/JohnChung2002/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 01:31:00 UTC
+ Last Updated on 09/12/2026 17:26:44 UTC
 <!--END_SECTION:waka-->
